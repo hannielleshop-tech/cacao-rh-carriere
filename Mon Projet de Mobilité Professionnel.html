@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan d'Action Carrière - CACAO RH Média</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <style>
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: white;
+      }
+
+      .hero-banner {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+        background-image: url('https://page.gensparksite.com/v1/base64_upload/9ea285079a478f15f1de2335803da385');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(139, 69, 19, 0.8) 0%, rgba(210, 105, 30, 0.6) 50%, rgba(220, 20, 60, 0.7) 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px;
+      }
+
+      .hero-text {
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        text-align: center;
+      }
+
+      .hero-title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .hero-subtitle {
+        font-size: 18px;
+        font-weight: 500;
+        opacity: 0.95;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 40px;
+        border-bottom: 3px solid #8b4513;
+        padding-bottom: 20px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        color: #8b4513;
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .logo {
+        width: 60px;
+        height: 60px;
+        border-radius: 8px;
+      }
+
+      .main-title {
+        color: #dc143c;
+        font-size: 32px;
+        font-weight: 700;
+        margin: 25px 0 15px 0;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      }
+
+      .sub-title {
+        color: #d2691e;
+        font-size: 18px;
+        font-weight: 500;
+        font-style: italic;
+        margin-bottom: 10px;
+      }
+
+      .section {
+        margin: 35px 0;
+        padding: 25px;
+        border-left: 6px solid #d2691e;
+        background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+        border-radius: 0 8px 8px 0;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      }
+
+      .section-title {
+        color: #8b4513;
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #d2691e;
+        padding-bottom: 8px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .form-group {
+        margin: 20px 0;
+      }
+
+      .form-label {
+        color: #8b4513;
+        font-weight: 600;
+        display: block;
+        margin-bottom: 10px;
+        font-size: 15px;
+      }
+
+      .text-area {
+        width: 100%;
+        min-height: 80px;
+        border: 2px solid #d2691e;
+        padding: 12px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        resize: vertical;
+        border-radius: 6px;
+        transition: border-color 0.3s ease;
+      }
+
+      .text-area:focus {
+        outline: none;
+        border-color: #8b4513;
+        box-shadow: 0 0 5px rgba(139, 69, 19, 0.3);
+      }
+
+      .input-line {
+        width: 100%;
+        border: none;
+        border-bottom: 2px solid #8b4513;
+        padding: 8px 0;
+        font-family: 'Poppins', sans-serif;
+        background: transparent;
+        font-size: 14px;
+        transition: border-color 0.3s ease;
+      }
+
+      .input-line:focus {
+        outline: none;
+        border-bottom-color: #d2691e;
+      }
+
+      .position-card {
+        border: 2px solid #8b4513;
+        padding: 20px;
+        margin: 20px 0;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease;
+      }
+
+      .position-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+      }
+
+      .position-title {
+        color: #dc143c;
+        font-weight: 600;
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+
+      .evaluation-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin: 10px 0;
+      }
+
+      .rating-scale {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 8px 0;
+      }
+
+      .rating-label {
+        min-width: 140px;
+        font-size: 12px;
+        color: #8b4513;
+        font-weight: 500;
+      }
+
+      .rating-boxes {
+        display: flex;
+        gap: 3px;
+      }
+
+      .rating-box {
+        width: 22px;
+        height: 22px;
+        border: 2px solid #8b4513;
+        display: inline-block;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        background-color: white;
+        position: relative;
+      }
+
+      .rating-box:hover {
+        background-color: #d2691e !important;
+        border-color: #d2691e;
+        transform: scale(1.1);
+      }
+
+      .rating-box.selected {
+        background-color: #d2691e !important;
+        border-color: #d2691e;
+      }
+
+      .action-plan {
+        background: linear-gradient(135deg, #f5f5f5 0%, #f0f0f0 100%);
+        border: 2px solid #d2691e;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      }
+
+      .action-title {
+        color: #dc143c;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .timeline {
+        display: flex;
+        justify-content: space-between;
+        margin: 10px 0;
+        font-size: 12px;
+      }
+
+      .timeline-item {
+        text-align: center;
+        flex: 1;
+      }
+
+      .results-section {
+        background: linear-gradient(135deg, #e8f5e8 0%, #ddf0dd 100%);
+        border: 2px solid #8b4513;
+        padding: 25px;
+        margin: 25px 0;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+
+      .download-section {
+        background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+        color: white;
+        padding: 25px;
+        margin: 30px 0;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+      }
+
+      .download-btn {
+        background: #d2691e;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 8px;
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+        transition: all 0.3s ease;
+        margin: 10px;
+      }
+
+      .download-btn:hover {
+        background: #dc143c;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(220, 20, 60, 0.4);
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 20px 15px;
+          max-width: 100%;
+        }
+        
+        .main-title {
+          font-size: 24px;
+        }
+        
+        .evaluation-grid {
+          grid-template-columns: 1fr;
+          gap: 10px;
+        }
+        
+        .timeline {
+          flex-direction: column;
+          gap: 10px;
+        }
+        
+        .rating-label {
+          min-width: 110px;
+          font-size: 12px;
+        }
+        
+        .rating-box {
+          width: 20px;
+          height: 20px;
+        }
+      }
+    </style>
+</head>
+<body>
+    <div class="hero-banner">
+      <div class="hero-overlay">
+        <div class="hero-text">
+          <div class="hero-title">STOP AUX CARRIÈRES PAR DÉFAUT !</div>
+          <div class="hero-subtitle">Durer au même poste = Danger, il est temps de bouger !!!</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="header">
+      <div class="brand">
+        <img src="https://page.gensparksite.com/v1/base64_upload/a6903df0e673accfaf16c311bae2c1a4" alt="CACAO RH Logo" class="logo">
+        <span>CACAO RH MÉDIA</span>
+      </div>
+      <h1 class="main-title">MON PROJET DE MOBILITÉ PROFESSIONNELLE</h1>
+      <div class="sub-title">De l'ambition à l'action!</div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">I- INFORMATIONS PERSONNELLES</h2>
+      <div class="form-group">
+        <label class="form-label">Nom et Prénom :</label>
+        <input type="text" class="input-line">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Poste actuel :</label>
+        <input type="text" class="input-line">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Ancienneté dans le poste :</label>
+        <input type="text" class="input-line">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Date de réalisation :</label>
+        <input type="text" class="input-line">
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">II- MES OBJECTIFS DE CARRIÈRE</h2>
+      <div class="form-group">
+        <label class="form-label">Vision professionnelle à 3-5 ans :</label>
+        <textarea class="text-area" placeholder="Où vous voyez-vous dans 3 à 5 ans ?"></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Secteur(s) d'activité privilégié(s) :</label>
+        <textarea class="text-area" placeholder="Industries, domaines qui vous intéressent..."></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Type d'environnement de travail souhaité :</label>
+        <textarea class="text-area" placeholder="Grande entreprise, PME, startup, international..."></textarea>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">III- MES POSTES CIBLES EN INTERNE</h2>
+
+      <div class="position-card">
+        <div class="position-title">POSTE INTERNE N°1</div>
+        <div class="form-group">
+          <label class="form-label">Intitulé du poste :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Département/Service :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="evaluation-grid">
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Chances de succès :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Adéquation profil :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Motivation :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Urgence :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences requises que je possède :</label>
+          <textarea class="text-area" placeholder="Listez vos compétences en adéquation..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences à développer :</label>
+          <textarea class="text-area" placeholder="Ce qui vous manque pour ce poste..."></textarea>
+        </div>
+      </div>
+
+      <div class="position-card">
+        <div class="position-title">POSTE INTERNE N°2</div>
+        <div class="form-group">
+          <label class="form-label">Intitulé du poste :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Département/Service :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="evaluation-grid">
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Chances de succès :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Adéquation profil :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Motivation :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Urgence :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences requises que je possède :</label>
+          <textarea class="text-area" placeholder="Listez vos compétences en adéquation..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences à développer :</label>
+          <textarea class="text-area" placeholder="Ce qui vous manque pour ce poste..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">IV- MES POSTES CIBLES EN EXTERNE</h2>
+
+      <div class="position-card">
+        <div class="position-title">POSTE EXTERNE N°1</div>
+        <div class="form-group">
+          <label class="form-label">Intitulé du poste :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Type d'entreprise/Secteur :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="evaluation-grid">
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Chances de succès :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Adéquation profil :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Motivation :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Urgence :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences requises que je possède :</label>
+          <textarea class="text-area" placeholder="Listez vos compétences en adéquation..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences à développer :</label>
+          <textarea class="text-area" placeholder="Ce qui vous manque pour ce poste..."></textarea>
+        </div>
+      </div>
+
+      <div class="position-card">
+        <div class="position-title">POSTE EXTERNE N°2</div>
+        <div class="form-group">
+          <label class="form-label">Intitulé du poste :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Type d'entreprise/Secteur :</label>
+          <input type="text" class="input-line">
+        </div>
+        <div class="evaluation-grid">
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Chances de succès :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Adéquation profil :</span>
+              <div class="rating-boxes">
+                <span class="rating-box selected" style="background-color: #d2691e;"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+          <div>
+            <div class="rating-scale">
+              <span class="rating-label">Motivation :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+            <div class="rating-scale">
+              <span class="rating-label">Urgence :</span>
+              <div class="rating-boxes">
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+                <span class="rating-box"></span>
+              </div>
+              <small>/5</small>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences requises que je possède :</label>
+          <textarea class="text-area" placeholder="Listez vos compétences en adéquation..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Compétences à développer :</label>
+          <textarea class="text-area" placeholder="Ce qui vous manque pour ce poste..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">V- PLAN D'ACTION DÉTAILLÉ</h2>
+
+      <div class="action-plan">
+        <div class="action-title">1️⃣ FORMATIONS À SUIVRE</div>
+        <div class="form-group">
+          <label class="form-label">Formations prioritaires identifiées :</label>
+          <textarea class="text-area" placeholder="Listez les formations nécessaires par ordre de priorité..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Organismes/Plateformes de formation :</label>
+          <textarea class="text-area" placeholder="Où suivre ces formations (interne, externe, en ligne...)"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Budget et financement :</label>
+          <textarea class="text-area" placeholder="Coûts estimés, CPF, plan de formation entreprise..."></textarea>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <strong>Formation 1</strong><br>
+            Date prévue: ___/___/______
+          </div>
+          <div class="timeline-item">
+            <strong>Formation 2</strong><br>
+            Date prévue: ___/___/______
+          </div>
+          <div class="timeline-item">
+            <strong>Formation 3</strong><br>
+            Date prévue: ___/___/______
+          </div>
+        </div>
+      </div>
+
+      <div class="action-plan">
+        <div class="action-title">2️⃣ MISE À JOUR CV ET PROFILS</div>
+        <div class="form-group">
+          <label class="form-label">Éléments à ajouter/modifier sur le CV :</label>
+          <textarea class="text-area" placeholder="Nouvelles compétences, projets récents, formations..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Adaptation CV par poste visé :</label>
+          <textarea class="text-area" placeholder="Personnalisations spécifiques pour chaque candidature..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Profils LinkedIn et réseaux sociaux :</label>
+          <textarea class="text-area" placeholder="Optimisations à apporter sur vos profils..."></textarea>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <strong>CV Général</strong><br>
+            Échéance: ___/___/______
+          </div>
+          <div class="timeline-item">
+            <strong>LinkedIn</strong><br>
+            Échéance: ___/___/______
+          </div>
+          <div class="timeline-item">
+            <strong>CV Ciblés</strong><br>
+            Échéance: ___/___/______
+          </div>
+        </div>
+      </div>
+
+      <div class="action-plan">
+        <div class="action-title">3️⃣ TIMING OPTIMAL POUR POSTULER</div>
+        <div class="form-group">
+          <label class="form-label">Période optimale pour candidature interne :</label>
+          <input type="text" class="input-line" placeholder="Mois/trimestre le plus favorable...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Personnes clés à contacter en interne :</label>
+          <textarea class="text-area" placeholder="Managers, RH, collègues pouvant vous recommander..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Période optimale pour candidature externe :</label>
+          <input type="text" class="input-line" placeholder="Saisonnalité du marché, conjoncture...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Entreprises cibles :</label>
+          <textarea class="text-area" placeholder="Listez les entreprises qui vous intéressent..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Réseau professionnel à activer :</label>
+          <textarea class="text-area" placeholder="Contacts, anciens collègues, relations..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">VI- PLANNING GLOBAL</h2>
+      <div class="form-group">
+        <label class="form-label">Échéances prioritaires (6 prochains mois) :</label>
+        <textarea class="text-area" placeholder="Planning détaillé des actions à mener..."></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Objectifs à 1 an :</label>
+        <textarea class="text-area" placeholder="Où souhaitez-vous être dans 12 mois ?"></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Indicateurs de réussite :</label>
+        <textarea class="text-area" placeholder="Comment mesurerez-vous votre progression ?"></textarea>
+      </div>
+    </div>
+
+    <div class="results-section">
+      <h2 class="section-title">✅ SUIVI DES RÉSULTATS</h2>
+      <p style="font-style: italic; color: #8b4513; margin-bottom: 20px">
+        Cette section est à remplir au fur et à mesure de l'avancement de votre plan d'action
+      </p>
+
+      <div class="form-group">
+        <label class="form-label">Formations réalisées :</label>
+        <textarea class="text-area" placeholder="À compléter après réalisation..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Candidatures envoyées :</label>
+        <textarea class="text-area" placeholder="Dates, entreprises, retours reçus..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Entretiens obtenus :</label>
+        <textarea class="text-area" placeholder="Dates, résultats, feedbacks..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Objectif atteint :</label>
+        <div style="margin: 10px 0">
+          ☐ Mutation interne réussie<br>
+          ☐ Poste externe obtenu<br>
+          ☐ Promotion sur poste actuel<br>
+          ☐ Autre: <input type="text" class="input-line" style="width: 300px; display: inline-block">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Date de réussite :</label>
+        <input type="text" class="input-line" placeholder="___/___/______">
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Bilan final et apprentissages :</label>
+        <textarea class="text-area" placeholder="Ce que cette démarche vous a apporté..."></textarea>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px">
+      <div style="color: #dc143c; font-weight: 600; font-size: 18px; margin-bottom: 10px">🎯 FÉLICITATIONS ! 🎯</div>
+      <div style="color: #8b4513; font-style: italic">
+        Vous venez de franchir la première étape vers une carrière choisie plutôt que subie !
+      </div>
+    </div>
+
+    <div class="download-section">
+      <h3 style="margin-bottom: 15px; font-size: 20px;">📄 TÉLÉCHARGER VOTRE DOCUMENT</h3>
+      <p style="margin-bottom: 20px; opacity: 0.9;">Une fois votre plan d'action complété, téléchargez-le pour le conserver</p>
+      <button class="download-btn" onclick="downloadDocument()">📥 TÉLÉCHARGER EN PDF</button>
+      <button class="download-btn" onclick="printDocument()">🖨️ IMPRIMER</button>
+      <button class="download-btn" onclick="saveProgress()">💾 SAUVEGARDER</button>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px; color: #8b4513; font-size: 12px">
+      Document CACAO RH MÉDIA - Plan d'Action Carrière © 2025
+    </div>
+
+    <script>
+      // Fonction pour télécharger le document en PDF
+      function downloadDocument() {
+        // Masquer les boutons pendant l'impression
+        const downloadSection = document.querySelector('.download-section');
+        downloadSection.style.display = 'none';
+        
+        // Utiliser l'API d'impression du navigateur
+        window.print();
+        
+        // Réafficher les boutons après impression
+        setTimeout(() => {
+          downloadSection.style.display = 'block';
+        }, 1000);
+      }
+      
+      // Fonction pour imprimer le document
+      function printDocument() {
+        const downloadSection = document.querySelector('.download-section');
+        downloadSection.style.display = 'none';
+        window.print();
+        setTimeout(() => {
+          downloadSection.style.display = 'block';
+        }, 1000);
+      }
+      
+      // Fonction pour sauvegarder la progression
+      function saveProgress() {
+        const formData = {};
+        
+        // Collecter toutes les données des formulaires
+        document.querySelectorAll('input, textarea').forEach(field => {
+          if (field.value) {
+            formData[field.placeholder || 'field'] = field.value;
+          }
+        });
+        
+        // Sauvegarder dans le localStorage
+        localStorage.setItem('cacaoRH_career_plan', JSON.stringify(formData));
+        
+        // Confirmation
+        alert('✅ Votre progression a été sauvegardée ! Vous pourrez la retrouver lors de votre prochaine visite.');
+      }
+      
+      // Charger la progression sauvegardée au chargement de la page
+      window.addEventListener('load', function() {
+        const savedData = localStorage.getItem('cacaoRH_career_plan');
+        if (savedData) {
+          const formData = JSON.parse(savedData);
+          
+          // Restaurer les données sauvegardées
+          document.querySelectorAll('input, textarea').forEach(field => {
+            const savedValue = formData[field.placeholder || 'field'];
+            if (savedValue) {
+              field.value = savedValue;
+            }
+          });
+        }
+        
+        // Réinitialiser les rating boxes si pas déjà fait
+        setTimeout(() => {
+          if (!window.ratingBoxesInitialized) {
+            initializeRatingBoxes();
+            window.ratingBoxesInitialized = true;
+          }
+        }, 100);
+      });
+      
+      // Gestion des cases de notation interactives
+      function initializeRatingBoxes() {
+        document.querySelectorAll('.rating-box').forEach(box => {
+          box.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            const parent = this.parentElement;
+            const boxes = parent.querySelectorAll('.rating-box');
+            const index = Array.from(boxes).indexOf(this);
+            
+            // Réinitialiser toutes les cases
+            boxes.forEach(b => {
+              b.style.backgroundColor = 'white';
+              b.classList.remove('selected');
+            });
+            
+            // Colorier jusqu'à la case cliquée
+            for (let i = 0; i <= index; i++) {
+              boxes[i].style.backgroundColor = '#d2691e';
+              boxes[i].classList.add('selected');
+            }
+            
+            // Sauvegarder la sélection
+            const ratingValue = index + 1;
+            console.log('Rating sélectionné:', ratingValue);
+          });
+        });
+      }
+      
+      // Initialiser au chargement du DOM
+      document.addEventListener('DOMContentLoaded', initializeRatingBoxes);
+    </script>
+</body>
+</html>
